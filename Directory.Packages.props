@@ -19,7 +19,7 @@
     <PackageVersion Include="Verify.SystemJson" Version="2.1.0" />
     <PackageVersion Include="Verify.WinForms" Version="6.1.1" />
     <PackageVersion Include="Verify.Xaml" Version="5.0.1" />
-    <PackageVersion Include="Verify.XunitV3" Version="33.7.3" />
+    <PackageVersion Include="Verify.XunitV3" Version="33.8.0" />
     <PackageVersion Include="xunit.v3" Version="4.0.3" />
     <PackageVersion Include="xunit.abstractions" Version="2.0.3" />
     <PackageVersion Include="xunit.v3.extensibility.core" Version="4.0.3" />
