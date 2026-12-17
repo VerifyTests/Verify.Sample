@@ -5,6 +5,7 @@ public static class ModuleInitializer
     [ModuleInitializer]
     public static void Initialize()
     {
+        VerifierSettings.AddExtraSettings(_ => _.OmitTrailingIndentSpace = true);
         VerifyHttp.Initialize();
         VerifyImageMagick.RegisterComparers(.01);
         VerifyImageSharp.Initialize();
